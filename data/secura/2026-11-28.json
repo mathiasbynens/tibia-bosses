@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-11-28T17:42:18.016Z",
-	"bosses": []
+	"timestamp": "2026-11-29T11:24:05.212Z",
+	"bosses": [
+		{
+			"name": "Groam",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Hatebreeder",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "The Mean Masher",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Yakchal",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-11-28T17:42:11.685Z",
-	"bosses": []
+	"timestamp": "2026-11-29T11:24:03.241Z",
+	"bosses": [
+		{
+			"name": "Gravelord Oshuran",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Hatebreeder",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

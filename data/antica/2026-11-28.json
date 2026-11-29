@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-11-28T17:42:09.761Z",
-	"bosses": []
+	"timestamp": "2026-11-29T11:24:02.638Z",
+	"bosses": [
+		{
+			"name": "Battlemaster Zunzu",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Hirintror",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Mr. Punish",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Omrafir",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

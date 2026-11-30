@@ -1,4 +1,20 @@
 {
-	"timestamp": "2026-11-29T18:05:07.568Z",
-	"bosses": []
+	"timestamp": "2026-11-30T12:50:35.664Z",
+	"bosses": [
+		{
+			"name": "Countess Sorrow",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "The Handmaiden",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Zushuka",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

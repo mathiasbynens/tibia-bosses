@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-02T07:08:12.410Z",
-	"bosses": []
+	"timestamp": "2026-12-03T01:28:17.586Z",
+	"bosses": [
+		{
+			"name": "Massacre",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

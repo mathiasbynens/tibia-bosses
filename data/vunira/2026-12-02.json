@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-12-02T07:08:18.839Z",
-	"bosses": []
+	"timestamp": "2026-12-03T01:28:19.842Z",
+	"bosses": [
+		{
+			"name": "Horestis",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Oodok Witchmaster",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Yakchal",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "draptor",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

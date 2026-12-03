@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-02T07:08:17.687Z",
-	"bosses": []
+	"timestamp": "2026-12-03T01:28:19.216Z",
+	"bosses": [
+		{
+			"name": "Rukor Zad",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

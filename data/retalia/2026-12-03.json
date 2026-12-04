@@ -1,4 +1,20 @@
 {
-	"timestamp": "2026-12-03T11:54:22.015Z",
-	"bosses": []
+	"timestamp": "2026-12-04T03:49:47.657Z",
+	"bosses": [
+		{
+			"name": "Arthom the Hunter",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Diblis the Fair",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "The Big Bad One",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

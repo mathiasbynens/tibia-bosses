@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-04T18:15:21.936Z",
-	"bosses": []
+	"timestamp": "2026-12-05T11:26:29.943Z",
+	"bosses": [
+		{
+			"name": "Fleabringer",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

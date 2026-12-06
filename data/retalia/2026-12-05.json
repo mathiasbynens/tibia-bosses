@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-05T18:18:31.328Z",
-	"bosses": []
+	"timestamp": "2026-12-06T11:17:43.038Z",
+	"bosses": [
+		{
+			"name": "Cublarc the Plunderer",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

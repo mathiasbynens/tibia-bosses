@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-05T18:18:26.935Z",
-	"bosses": []
+	"timestamp": "2026-12-06T11:17:41.838Z",
+	"bosses": [
+		{
+			"name": "Dharalion",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "The Pale Count",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

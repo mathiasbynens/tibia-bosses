@@ -1,4 +1,20 @@
 {
-	"timestamp": "2026-12-06T18:04:52.817Z",
-	"bosses": []
+	"timestamp": "2026-12-07T12:33:12.963Z",
+	"bosses": [
+		{
+			"name": "Tyrn",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Zevelon Duskbringer",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "midnight panther",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

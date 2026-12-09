@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-08T21:30:14.097Z",
-	"bosses": []
+	"timestamp": "2026-12-09T15:51:52.110Z",
+	"bosses": [
+		{
+			"name": "The Handmaiden",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

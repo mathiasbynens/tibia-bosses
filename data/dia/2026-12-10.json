@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-12-10T00:15:56.659Z",
-	"bosses": []
+	"timestamp": "2026-12-10T17:36:48.945Z",
+	"bosses": [
+		{
+			"name": "Burster",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Cublarc the Plunderer",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "General Murius",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Warlord Ruzad",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

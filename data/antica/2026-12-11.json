@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-11T02:47:55.178Z",
-	"bosses": []
+	"timestamp": "2026-12-11T18:56:57.047Z",
+	"bosses": [
+		{
+			"name": "Dreadful Disruptor",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Fleabringer",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

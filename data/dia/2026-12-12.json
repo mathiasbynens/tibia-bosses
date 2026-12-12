@@ -1,4 +1,20 @@
 {
-	"timestamp": "2026-12-12T02:42:13.343Z",
-	"bosses": []
+	"timestamp": "2026-12-12T17:39:06.762Z",
+	"bosses": [
+		{
+			"name": "Arthom the Hunter",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Captain Jones",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Fleabringer",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

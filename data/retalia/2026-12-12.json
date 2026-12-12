@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-12-12T02:42:18.841Z",
-	"bosses": []
+	"timestamp": "2026-12-12T17:39:08.584Z",
+	"bosses": [
+		{
+			"name": "Grorlam",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Sir Valorcrest",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "draptor",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "midnight panther",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

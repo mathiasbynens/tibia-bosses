@@ -1,4 +1,30 @@
 {
-	"timestamp": "2026-12-13T01:23:49.488Z",
-	"bosses": []
+	"timestamp": "2026-12-13T16:56:52.899Z",
+	"bosses": [
+		{
+			"name": "The Evil Eye",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "The Plasmother",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "White Pale",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Xenia",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Zushuka",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

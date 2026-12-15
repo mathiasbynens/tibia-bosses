@@ -1,4 +1,20 @@
 {
-	"timestamp": "2026-12-15T06:54:53.199Z",
-	"bosses": []
+	"timestamp": "2026-12-15T22:32:18.965Z",
+	"bosses": [
+		{
+			"name": "Battlemaster Zunzu",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Hairman the Huge",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "draptor",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-16T04:28:58.866Z",
-	"bosses": []
+	"timestamp": "2026-12-16T13:54:32.697Z",
+	"bosses": [
+		{
+			"name": "draptor",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

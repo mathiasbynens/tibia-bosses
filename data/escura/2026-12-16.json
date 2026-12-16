@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-16T04:28:55.228Z",
-	"bosses": []
+	"timestamp": "2026-12-16T13:54:31.393Z",
+	"bosses": [
+		{
+			"name": "Oodok Witchmaster",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "midnight panther",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

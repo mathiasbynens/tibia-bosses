@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-17T15:57:26.664Z",
-	"bosses": []
+	"timestamp": "2026-12-18T09:04:15.326Z",
+	"bosses": [
+		{
+			"name": "yeti",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

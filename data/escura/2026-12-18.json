@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-18T15:53:59.895Z",
-	"bosses": []
+	"timestamp": "2026-12-19T08:50:53.183Z",
+	"bosses": [
+		{
+			"name": "Arthom the Hunter",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "midnight panther",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

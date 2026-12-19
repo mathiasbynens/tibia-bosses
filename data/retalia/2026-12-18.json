@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-18T15:54:02.900Z",
-	"bosses": []
+	"timestamp": "2026-12-19T08:50:54.200Z",
+	"bosses": [
+		{
+			"name": "Man in the Cave",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Shlorg",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

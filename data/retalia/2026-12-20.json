@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-12-20T15:23:02.638Z",
-	"bosses": []
+	"timestamp": "2026-12-21T09:59:46.181Z",
+	"bosses": [
+		{
+			"name": "Dharalion",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Gravelord Oshuran",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Horestis",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "midnight panther",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

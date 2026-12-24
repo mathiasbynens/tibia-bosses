@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-23T16:48:13.092Z",
-	"bosses": []
+	"timestamp": "2026-12-24T09:45:50.499Z",
+	"bosses": [
+		{
+			"name": "The Evil Eye",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Zevelon Duskbringer",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

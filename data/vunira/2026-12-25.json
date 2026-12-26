@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-25T16:45:00.295Z",
-	"bosses": []
+	"timestamp": "2026-12-26T09:20:08.136Z",
+	"bosses": [
+		{
+			"name": "Grandfather Tridian",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Yakchal",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

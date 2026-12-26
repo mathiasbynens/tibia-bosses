@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-25T16:44:52.958Z",
-	"bosses": []
+	"timestamp": "2026-12-26T09:20:05.523Z",
+	"bosses": [
+		{
+			"name": "Captain Jones",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "The Pale Count",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

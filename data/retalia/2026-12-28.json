@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-12-28T20:15:04.568Z",
-	"bosses": []
+	"timestamp": "2026-12-29T10:21:14.772Z",
+	"bosses": [
+		{
+			"name": "Cublarc the Plunderer",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Diblis the Fair",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Mahatheb",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "draptor",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

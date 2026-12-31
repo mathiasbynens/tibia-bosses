@@ -1,4 +1,25 @@
 {
-	"timestamp": "2026-12-30T17:12:49.946Z",
-	"bosses": []
+	"timestamp": "2026-12-31T10:04:48.929Z",
+	"bosses": [
+		{
+			"name": "High Templar Cobrass",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Ocyakao",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Oodok Witchmaster",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Xenia",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

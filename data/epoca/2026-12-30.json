@@ -1,4 +1,15 @@
 {
-	"timestamp": "2026-12-30T17:12:46.517Z",
-	"bosses": []
+	"timestamp": "2026-12-31T10:04:47.430Z",
+	"bosses": [
+		{
+			"name": "Arachir the Ancient One",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Yakchal",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

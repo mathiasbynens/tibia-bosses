@@ -1,4 +1,10 @@
 {
-	"timestamp": "2026-12-30T17:12:47.336Z",
-	"bosses": []
+	"timestamp": "2026-12-31T10:04:47.882Z",
+	"bosses": [
+		{
+			"name": "Sir Valorcrest",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

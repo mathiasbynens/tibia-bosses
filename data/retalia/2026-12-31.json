@@ -1,4 +1,20 @@
 {
-	"timestamp": "2026-12-31T17:26:20.016Z",
-	"bosses": []
+	"timestamp": "2027-01-01T10:35:40.741Z",
+	"bosses": [
+		{
+			"name": "The Frog Prince",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Zevelon Duskbringer",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "midnight panther",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

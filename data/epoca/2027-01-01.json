@@ -1,4 +1,10 @@
 {
-	"timestamp": "2027-01-01T17:38:50.293Z",
-	"bosses": []
+	"timestamp": "2027-01-02T09:50:32.466Z",
+	"bosses": [
+		{
+			"name": "Hairman the Huge",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }

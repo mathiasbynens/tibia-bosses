@@ -1,4 +1,15 @@
 {
-	"timestamp": "2027-01-01T17:38:56.407Z",
-	"bosses": []
+	"timestamp": "2027-01-02T09:50:33.984Z",
+	"bosses": [
+		{
+			"name": "The Voice of Ruin",
+			"chance": 0,
+			"killed": true
+		},
+		{
+			"name": "Zevelon Duskbringer",
+			"chance": 0,
+			"killed": true
+		}
+	]
 }
